@@ -21,6 +21,11 @@ const sections: LegalSection[] = [
   { title: "Contact Form Information", body: [
     "When you submit the contact form or a privacy request form, we receive your name, email address, selected category and the message you write. If you contact us by telephone, we may receive your telephone number and the details you choose to share.",
   ] },
+  { title: "Telephone Calls and Other Communications", body: [
+    "If you call us, send a text message, use a live chat or use a click-to-call or click-to-message feature in one of our advertisements (together, “Communications”), we receive your telephone number and whatever you choose to tell us.",
+    "To evaluate and improve the quality of advertising programs and our own service, Communications may be monitored or recorded. Recordings may be made by the advertising platform provider that delivers our advertisements, and may be used by that provider, by us, or by a third party approved by that provider or by us. By initiating or continuing a Communication, you acknowledge this notice and consent to the monitoring, recording and use described here. If you do not consent, please do not call or text; use the contact form instead.",
+    "Please do not share health information, passwords, one-time verification codes or payment card details during any Communication. Recordings are handled under this policy, and you may submit a privacy request about them through our Do Not Sell or Share page.",
+  ] },
   { title: "Automatically Collected Information", body: [
     "Like most websites, our servers and hosting provider may automatically record technical information such as IP address, browser type, device type, pages requested and date and time of access. This is used to operate, secure and troubleshoot the Website, including rate limiting and spam prevention.",
   ] },

@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { JsonLd } from "@/components/ui/JsonLd";
 import { Band } from "@/components/ui/Band";
 import { Mail, Phone } from "lucide-react";
@@ -36,7 +37,8 @@ export default function ContactPage() {
           </div>
           <div className={`${card} p-6`}>
             <h2 className="font-semibold text-fg">Before you contact us</h2>
-            <p className="mt-2 text-sm text-fg2">We provide general guidance only. We cannot access accounts, change or cancel orders, issue refunds, process payments or control deliveries.</p>
+            <p className="mt-2 text-sm text-fg2">Calls, texts and chats may be monitored or recorded to evaluate and improve quality; by contacting us this way you consent. See our <Link className="text-fg underline underline-offset-4" href="/privacy-policy">Privacy Policy</Link>. We are not subject to HIPAA, so please do not share health information.</p>
+            <p className="mt-3 text-sm text-fg2">We provide general guidance only. We cannot access accounts, change or cancel orders, issue refunds, process payments or control deliveries.</p>
             <IndependentNotice className="mt-4" />
           </div>
         </aside>

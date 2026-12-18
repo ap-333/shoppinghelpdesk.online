@@ -42,6 +42,7 @@ export const faqGroups: FaqGroup[] = [
       { q: "Do you need my full payment information?", a: "No. We do not need full payment card details and we ask that you do not send them." },
       { q: "Do I need to share my payment information?", a: "No. Our assistance does not require payment information, so please do not share it." },
       { q: "How can I contact your team?", a: "Use the Contact page to send an inquiry, or use the telephone number published on the site." },
+      { q: "Are calls and text messages recorded?", a: "Telephone calls, text messages, chats and other communications started through our advertisements or website may be monitored or recorded by the advertising platform provider, and recordings may be used by that provider, by us or by an approved third party to evaluate and improve quality. By calling or texting, you consent to this. Please do not share health information, passwords, verification codes or payment details." },
       { q: "How is contact form information handled?", a: "Information you submit is used to respond to your inquiry. See our Privacy Policy for details on use, sharing and retention." },
     ],
   },
